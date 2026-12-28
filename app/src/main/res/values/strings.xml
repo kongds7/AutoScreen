@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">定时解锁</string>
+    <string name="app_desc">按时解锁屏幕并启动指定应用，到期自动锁屏</string>
+
+    <string name="accessibility_label">定时解锁 · 结束应用</string>
+    <string name="accessibility_desc">仅在定时任务执行完、需要结束目标应用时使用：自动打开该应用的「应用信息 → 结束运行」并点击「确定」。平时不读取、不操作任何界面内容。</string>
+</resources>

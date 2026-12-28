@@ -1,0 +1,13 @@
+# 构建产物与本地缓存
+.gradle/
+build/
+app/build/
+*.apk
+
+# 本机路径配置（含 Android SDK 绝对路径，不应进仓库）
+local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
